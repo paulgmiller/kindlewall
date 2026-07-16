@@ -1,0 +1,8 @@
+/bin/
+/dist/
+/.kindlewall/
+*.db
+*.db-shm
+*.db-wal
+kindle-wall-*.jpg
+kindle-wall-hd.zip
